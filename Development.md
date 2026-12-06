@@ -1,6 +1,6 @@
 # Development
 
-How the code is laid out and how a change is checked. To build, see [BUILD.md](https://github.com/cremenescu/mRemoteNXT/blob/develop/BUILD.md); for how a change lands, see [CONTRIBUTING.md](https://github.com/cremenescu/mRemoteNXT/blob/develop/CONTRIBUTING.md).
+How the code is laid out and how a change is checked. To build, see [BUILD.md](https://github.com/cremenescu/mRemoteNXT/blob/develop/BUILD.md); for how a change lands, see [CONTRIBUTING.md](https://github.com/cremenescu/mRemoteNXT/blob/develop/CONTRIBUTING.md). If an AI tool writes part of a change, see [Writing code with AI](Writing-Code-with-AI).
 
 ## Layout
 

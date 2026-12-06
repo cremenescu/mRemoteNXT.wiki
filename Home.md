@@ -25,6 +25,7 @@ mRemoteNXT is a native macOS client for SSH, Telnet, SFTP, RDP, VNC and HTTP/HTT
 ## Working on the code
 
 - [Development](Development): how the code is laid out and how it is tested.
+- [Writing code with AI](Writing-Code-with-AI): what to check before opening a pull request written with an AI tool.
 - [BUILD.md](https://github.com/cremenescu/mRemoteNXT/blob/develop/BUILD.md) and [CONTRIBUTING.md](https://github.com/cremenescu/mRemoteNXT/blob/develop/CONTRIBUTING.md) in the repository.
 
 Questions go to [Discussions](https://github.com/cremenescu/mRemoteNXT/discussions), bugs to [Issues](https://github.com/cremenescu/mRemoteNXT/issues).
