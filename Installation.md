@@ -26,4 +26,4 @@ See [BUILD.md](https://github.com/cremenescu/mRemoteNXT/blob/develop/BUILD.md). 
 
 ## Removing it
 
-Quit the app and move it from Applications to the Bin. Your configuration files are wherever you saved them, and the app's preferences are in `~/Library/Preferences/ro.cremenescu.mRemoteNXT.plist`. The diagnostic log, if you turned it on, is in `~/Library/Logs/mRemoteNXT/`.
+Quit the app and move it from Applications to the Bin. Your configuration files are wherever you saved them, and the app's preferences are in `~/Library/Preferences/ro.cremenescu.mRemoteNXT.plist`. The diagnostic logs, if you turned them on, are in `~/Library/Logs/mRemoteNXT/`.
